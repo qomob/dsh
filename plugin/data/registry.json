@@ -6223,6 +6223,11 @@
    "installCmd": "dsh plugin add \"github:luxiangyi1203/dsh-plugin-sidebar-shelf\"",
    "url": "https://github.com/luxiangyi1203/dsh-plugin-sidebar-shelf",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:38:36.155Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-30T10:21:33Z",
    "repoSizeKb": 347,
    "language": "JavaScript",
@@ -9014,6 +9019,11 @@
    "installCmd": "dsh plugin add \"github:cxy200086/dsh-plugin-release-notes\"",
    "url": "https://github.com/cxy200086/dsh-plugin-release-notes",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:38:39.161Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-27T05:45:19Z",
    "repoSizeKb": 11,
    "language": "JavaScript",
@@ -10700,6 +10710,11 @@
    "installCmd": "dsh plugin add \"github:MeowSaint/dsh-agent-import\"",
    "url": "https://github.com/MeowSaint/dsh-agent-import",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:38:40.946Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-28T06:04:50Z",
    "repoSizeKb": 63,
    "language": "JavaScript",
@@ -23867,6 +23882,11 @@
    "installCmd": "dsh plugin add \"github:yulinxie/dsh-plugin-balance\"",
    "url": "https://github.com/yulinxie/dsh-plugin-balance",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:38:54.544Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-11-07T06:58:09Z",
    "repoSizeKb": 24,
    "language": "JavaScript"
@@ -42589,6 +42609,11 @@
    "installCmd": "dsh plugin add \"github:6qimingzl/dsh-process-voyager\"",
    "url": "https://github.com/6qimingzl/dsh-process-voyager",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:13.252Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-29T17:40:34Z",
    "repoSizeKb": 3723,
    "language": "TypeScript",
@@ -45480,6 +45505,11 @@
    "installCmd": "dsh plugin add \"github:xuhao1/gemini-chan-theme\"",
    "url": "https://github.com/xuhao1/gemini-chan-theme",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:16.159Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-20T20:55:45Z",
    "repoSizeKb": 253437,
    "language": "JavaScript",
@@ -46804,6 +46834,11 @@
    "installCmd": "dsh plugin add \"github:ETC-yekong/dsh-shared-sessions\"",
    "url": "https://github.com/ETC-yekong/dsh-shared-sessions",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:17.508Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-05T07:33:45Z",
    "repoSizeKb": 154,
    "language": "JavaScript",
@@ -58308,6 +58343,11 @@
    "installCmd": "dsh plugin add \"github:228443632/dsh-session-focus\"",
    "url": "https://github.com/228443632/dsh-session-focus",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:29.060Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-25T02:28:05Z",
    "repoSizeKb": 786,
    "language": "HTML",
@@ -59606,6 +59646,11 @@
    "installCmd": "dsh plugin add \"github:EasyGuo114514/dsh-clawd\"",
    "url": "https://github.com/EasyGuo114514/dsh-clawd",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:30.412Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-27T03:47:29Z",
    "repoSizeKb": 1499,
    "language": "TypeScript",
@@ -61580,6 +61625,11 @@
    "installCmd": "dsh plugin add \"github:maya-stark/dsh-youdao-llm-translator\"",
    "url": "https://github.com/maya-stark/dsh-youdao-llm-translator",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:32.479Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-30T09:13:37Z",
    "repoSizeKb": 222,
    "language": "JavaScript",
@@ -63809,6 +63859,11 @@
    "installCmd": "dsh plugin add \"github:yugyq/dsh-composer-quill-next\"",
    "url": "https://github.com/yugyq/dsh-composer-quill-next",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:34.784Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-28T10:54:17Z",
    "repoSizeKb": 415,
    "homepage": "https://github.com/yugyq/dsh-composer-quill-next/releases",
@@ -64609,6 +64664,11 @@
    "installCmd": "dsh plugin add \"github:hjw110520/dsh-token-usage\"",
    "url": "https://github.com/hjw110520/dsh-token-usage",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:35.601Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-30T02:06:28Z",
    "repoSizeKb": 61,
    "language": "JavaScript",
@@ -66619,6 +66679,11 @@
    "installCmd": "dsh plugin add \"github:zyfgg-666/dsh-skin-wanzhou\"",
    "url": "https://github.com/zyfgg-666/dsh-skin-wanzhou",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:37.678Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-29T13:41:18Z",
    "repoSizeKb": 39420,
    "language": "JavaScript",
@@ -69652,6 +69717,11 @@
    "installCmd": "dsh plugin add \"github:o0YoRHa2b0o/dsh-delete-restart\"",
    "url": "https://github.com/o0YoRHa2b0o/dsh-delete-restart",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:40.696Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-25T19:03:07Z",
    "repoSizeKb": 23,
    "language": "JavaScript",
@@ -76186,6 +76256,11 @@
    "installCmd": "dsh plugin add \"github:adamcjm/dsh-enhancer\"",
    "url": "https://github.com/adamcjm/dsh-enhancer",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:47.362Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-10-23T06:40:42Z",
    "repoSizeKb": 3634,
    "language": "JavaScript",
@@ -76353,6 +76428,11 @@
    "installCmd": "dsh plugin add \"github:AlcodFBIOPEN/dsh-whale-persona-panel\"",
    "url": "https://github.com/AlcodFBIOPEN/dsh-whale-persona-panel",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:47.535Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-30T14:55:03Z",
    "repoSizeKb": 101,
    "language": "JavaScript",
@@ -76932,6 +77012,11 @@
    "installCmd": "dsh plugin add \"github:Chen447-creator/dsh-study-workbench\"",
    "url": "https://github.com/Chen447-creator/dsh-study-workbench",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:48.141Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-27T01:45:34Z",
    "repoSizeKb": 303,
    "language": "JavaScript"
@@ -77091,6 +77176,11 @@
    "installCmd": "dsh plugin add \"github:chxiank/kairo-ai\"",
    "url": "https://github.com/chxiank/kairo-ai",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:48.309Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-19T06:27:36Z",
    "repoSizeKb": 6101,
    "language": "JavaScript",
@@ -78013,6 +78103,11 @@
    "installCmd": "dsh plugin add \"github:gifts1912/next-prompt-prediction-tab-completion-promptwake\"",
    "url": "https://github.com/gifts1912/next-prompt-prediction-tab-completion-promptwake",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:49.262Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-29T06:06:54Z",
    "repoSizeKb": 1239,
    "homepage": "https://www.zhiyuanv.com/promptwake.html",
@@ -78584,6 +78679,11 @@
    "installCmd": "dsh plugin add \"github:jojojo-quant/dsh-cache-predict\"",
    "url": "https://github.com/jojojo-quant/dsh-cache-predict",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:49.829Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-30T08:29:40Z",
    "repoSizeKb": 127,
    "homepage": "https://www.npmjs.com/package/dsh-cache-predict",
@@ -78771,6 +78871,11 @@
    "installCmd": "dsh plugin add \"github:kangjianqq809295733/dsh-model-favorites-plus\"",
    "url": "https://github.com/kangjianqq809295733/dsh-model-favorites-plus",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:50.027Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-21T02:57:37Z",
    "repoSizeKb": 32,
    "homepage": "https://github.com/kangjianqq809295733/dsh-model-favorites-plus",
@@ -78960,6 +79065,11 @@
    "installCmd": "dsh plugin add \"github:kkkpc/dsh-ui-progress\"",
    "url": "https://github.com/kkkpc/dsh-ui-progress",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:50.227Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-06T08:35:49Z",
    "repoSizeKb": 387,
    "language": "TypeScript",
@@ -80298,6 +80408,11 @@
    "installCmd": "dsh plugin add \"github:naiqiu-cat/dsh-update-notes\"",
    "url": "https://github.com/naiqiu-cat/dsh-update-notes",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:51.636Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-30T04:57:16Z",
    "repoSizeKb": 288,
    "language": "JavaScript",
@@ -80431,6 +80546,11 @@
    "installCmd": "dsh plugin add \"github:NoahNiu/PromptPilot\"",
    "url": "https://github.com/NoahNiu/PromptPilot",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:51.778Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-29T13:58:49Z",
    "repoSizeKb": 127,
    "language": "JavaScript",
@@ -81247,6 +81367,11 @@
    "installCmd": "dsh plugin add \"github:s2396/dsh-ppt-polish\"",
    "url": "https://github.com/s2396/dsh-ppt-polish",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:52.632Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-29T00:32:56Z",
    "repoSizeKb": 552,
    "homepage": "https://github.com/s2396/dsh-ppt-polish#readme",
@@ -81924,6 +82049,11 @@
    "installCmd": "dsh plugin add \"github:suzhengda/dsh-quick-phrases\"",
    "url": "https://github.com/suzhengda/dsh-quick-phrases",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:53.339Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-22T09:19:35Z",
    "repoSizeKb": 71,
    "homepage": "https://github.com/suzhengda/dsh-quick-phrases",
@@ -82279,6 +82409,11 @@
    "installCmd": "dsh plugin add \"github:unknown3310v0/nebula-markdown-editor\"",
    "url": "https://github.com/unknown3310v0/nebula-markdown-editor",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:53.723Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-16T09:01:13Z",
    "repoSizeKb": 1207,
    "language": "TypeScript",
@@ -83691,6 +83826,11 @@
    "installCmd": "dsh plugin add \"github:zsbooody/dsh-reply-prediction\"",
    "url": "https://github.com/zsbooody/dsh-reply-prediction",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:55.208Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-30T05:51:54Z",
    "repoSizeKb": 12,
    "language": "JavaScript",
@@ -83746,6 +83886,11 @@
    "installCmd": "dsh plugin add \"github:0degaard/dsh-balance-history\"",
    "url": "https://github.com/0degaard/dsh-balance-history",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:55.265Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-24T11:00:27Z",
    "repoSizeKb": 110,
    "language": "JavaScript",
@@ -85877,6 +86022,11 @@
    "installCmd": "dsh plugin add \"github:visiongaiatechnology/deepseek-pulse\"",
    "url": "https://github.com/visiongaiatechnology/deepseek-pulse",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:57.443Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-17T10:52:07Z",
    "repoSizeKb": 1658,
    "homepage": "https://github.com/deepseek-ai/deepseek-harness",
@@ -86243,6 +86393,11 @@
    "installCmd": "dsh plugin add \"github:zzpufo/dsh-plan-usage-state\"",
    "url": "https://github.com/zzpufo/dsh-plan-usage-state",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:57.842Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-30T03:37:49Z",
    "repoSizeKb": 262,
    "language": "JavaScript",
@@ -86755,6 +86910,11 @@
    "installCmd": "dsh plugin add \"github:emilia-lj/dsh-emilia-theme\"",
    "url": "https://github.com/emilia-lj/dsh-emilia-theme",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:58.373Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-30T07:59:28Z",
    "repoSizeKb": 5117,
    "homepage": "https://www.npmjs.com/package/dsh-emilia-theme",
@@ -86870,6 +87030,11 @@
    "installCmd": "dsh plugin add \"github:Giraffecoffe/DSH-skin-Stars-Melody\"",
    "url": "https://github.com/Giraffecoffe/DSH-skin-Stars-Melody",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:58.487Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-29T02:01:33Z",
    "repoSizeKb": 1861,
    "language": "JavaScript",
@@ -87143,6 +87308,11 @@
    "installCmd": "dsh plugin add \"github:lrgtaiji/dsh-appearance-studio\"",
    "url": "https://github.com/lrgtaiji/dsh-appearance-studio",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:58.771Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-30T03:17:57Z",
    "repoSizeKb": 45,
    "language": "JavaScript"
@@ -87166,6 +87336,11 @@
    "installCmd": "dsh plugin add \"github:Lygus-496/dsh-cyui\"",
    "url": "https://github.com/Lygus-496/dsh-cyui",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:58.798Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-11-14T15:33:09Z",
    "repoSizeKb": 458,
    "language": "JavaScript",
@@ -87247,6 +87422,11 @@
    "installCmd": "dsh plugin add \"github:MiseryOvO/dsh-fairy\"",
    "url": "https://github.com/MiseryOvO/dsh-fairy",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:39:58.880Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-29T16:38:51Z",
    "repoSizeKb": 12639,
    "language": "JavaScript",
@@ -90199,6 +90379,11 @@
    "installCmd": "dsh plugin add \"github:yxbll/dsh-inferfit\"",
    "url": "https://github.com/yxbll/dsh-inferfit",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:40:01.967Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-29T18:37:09Z",
    "repoSizeKb": 655,
    "language": "JavaScript",
@@ -90357,6 +90542,11 @@
    "installCmd": "dsh plugin add \"github:znlgis/dsh-qwen-token-plan-allin\"",
    "url": "https://github.com/znlgis/dsh-qwen-token-plan-allin",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:40:02.152Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-29T02:26:47Z",
    "repoSizeKb": 1420,
    "language": "JavaScript",
@@ -90769,6 +90959,11 @@
    "installCmd": "dsh plugin add \"github:WilShi/dsh-feishu-surface\"",
    "url": "https://github.com/WilShi/dsh-feishu-surface",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:40:02.601Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-18T14:52:31Z",
    "repoSizeKb": 2063,
    "language": "JavaScript",
@@ -90986,6 +91181,11 @@
    "installCmd": "dsh plugin add \"github:afnath-ahamed/dsh-session-delete-trash\"",
    "url": "https://github.com/afnath-ahamed/dsh-session-delete-trash",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:40:02.857Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-19T15:14:15Z",
    "repoSizeKb": 2933,
    "homepage": "https://afnath-ahamed.github.io/dsh-session-delete-trash/",
@@ -91129,6 +91329,11 @@
    "installCmd": "dsh plugin add \"github:bingwenwen05-lab/dsh-session-delete-ng\"",
    "url": "https://github.com/bingwenwen05-lab/dsh-session-delete-ng",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:40:03.010Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-29T04:01:22Z",
    "repoSizeKb": 42,
    "language": "JavaScript",
@@ -92414,6 +92619,11 @@
    "installCmd": "dsh plugin add \"github:kza20080815-cmd/dsh-user-message-edit\"",
    "url": "https://github.com/kza20080815-cmd/dsh-user-message-edit",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:40:04.405Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-29T10:53:22Z",
    "repoSizeKb": 45,
    "homepage": "https://github.com/kza20080815-cmd/dsh-user-message-edit#readme",
@@ -94356,6 +94566,11 @@
    "installCmd": "dsh plugin add \"github:xubbllanan-lab/dsh-context-gear\"",
    "url": "https://github.com/xubbllanan-lab/dsh-context-gear",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:40:06.459Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-30T05:40:00Z",
    "repoSizeKb": 3494,
    "language": "JavaScript",
@@ -96295,6 +96510,11 @@
    "installCmd": "dsh plugin add \"github:6f88hc5bt7-cell/dsh-update-all-plugins\"",
    "url": "https://github.com/6f88hc5bt7-cell/dsh-update-all-plugins",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:40:08.397Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-28T13:25:13Z",
    "repoSizeKb": 56,
    "language": "JavaScript",
@@ -96499,6 +96719,11 @@
    "installCmd": "dsh plugin add \"github:alexacllfz-loong/dsh-thought-checkpoint\"",
    "url": "https://github.com/alexacllfz-loong/dsh-thought-checkpoint",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:40:08.598Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-28T07:37:53Z",
    "repoSizeKb": 26,
    "language": "JavaScript",
@@ -147016,6 +147241,11 @@
    "installCmd": "dsh plugin add \"github:Jimmyliweihao/dsh-aurora-effort-slider\"",
    "url": "https://github.com/Jimmyliweihao/dsh-aurora-effort-slider",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:41:01.021Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-10-08T13:45:49Z",
    "repoSizeKb": 3858,
    "language": "JavaScript",
@@ -180685,6 +180915,11 @@
    "installCmd": "dsh plugin add \"github:xuhx24/dsh-prompt-questionnaire\"",
    "url": "https://github.com/xuhx24/dsh-prompt-questionnaire",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:41:36.309Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-26T07:17:34Z",
    "repoSizeKb": 369,
    "language": "JavaScript",
@@ -194051,6 +194286,11 @@
    "installCmd": "dsh plugin add \"github:niukakak1047529849-bit/dsh-workbuddy-session-overview\"",
    "url": "https://github.com/niukakak1047529849-bit/dsh-workbuddy-session-overview",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:41:51.459Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-30T01:12:21Z",
    "repoSizeKb": 395,
    "language": "JavaScript",
@@ -194550,6 +194790,11 @@
    "installCmd": "dsh plugin add \"github:gmx369x/dsh-tidemind\"",
    "url": "https://github.com/gmx369x/dsh-tidemind",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:41:52.093Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-27T20:58:17Z",
    "repoSizeKb": 6495,
    "language": "JavaScript",
@@ -194694,6 +194939,11 @@
    "installCmd": "dsh plugin add \"github:rainyheartzhuo-png/dsh-deepsleep\"",
    "url": "https://github.com/rainyheartzhuo-png/dsh-deepsleep",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:41:52.309Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-11-30T17:57:11Z",
    "repoSizeKb": 221,
    "language": "JavaScript",
@@ -196376,6 +196626,11 @@
    "installCmd": "dsh plugin add \"github:Matsumi77/proactive_Yan\"",
    "url": "https://github.com/Matsumi77/proactive_Yan",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:41:54.202Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-29T13:08:52Z",
    "repoSizeKb": 1319,
    "language": "TypeScript"
@@ -196550,6 +196805,11 @@
    "installCmd": "dsh plugin add \"github:2994650874-coder/dsh-agents-bot\"",
    "url": "https://github.com/2994650874-coder/dsh-agents-bot",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:41:54.407Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-11-08T17:15:35Z",
    "repoSizeKb": 2656,
    "language": "JavaScript",
@@ -197334,6 +197594,11 @@
    "installCmd": "dsh plugin add \"github:cui-2017/dsh-approval-zh\"",
    "url": "https://github.com/cui-2017/dsh-approval-zh",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:41:55.324Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-30T08:02:02Z",
    "repoSizeKb": 23,
    "language": "JavaScript",
@@ -199045,6 +199310,11 @@
    "installCmd": "dsh plugin add \"github:MineQA/dsh-smoother-gears\"",
    "url": "https://github.com/MineQA/dsh-smoother-gears",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:41:57.349Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-27T15:42:19Z",
    "repoSizeKb": 1543,
    "language": "JavaScript",
@@ -199209,6 +199479,11 @@
    "installCmd": "dsh plugin add \"github:Nu11Point3r/dsh-integration-organizer\"",
    "url": "https://github.com/Nu11Point3r/dsh-integration-organizer",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:41:57.548Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-18T08:04:31Z",
    "repoSizeKb": 69,
    "language": "JavaScript",
@@ -199903,6 +200178,11 @@
    "installCmd": "dsh plugin add \"github:sparkjokerben/dsh-instructions\"",
    "url": "https://github.com/sparkjokerben/dsh-instructions",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:41:58.355Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-19T16:42:08Z",
    "repoSizeKb": 85,
    "language": "JavaScript",
@@ -200918,6 +201198,11 @@
    "installCmd": "dsh plugin add \"github:znlgis/dsh-gis-geolibre\"",
    "url": "https://github.com/znlgis/dsh-gis-geolibre",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:41:59.530Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-24T17:07:11Z",
    "repoSizeKb": 65393,
    "language": "JavaScript",
@@ -202207,6 +202492,11 @@
    "installCmd": "dsh plugin add \"github:ch1llness/dsh-theme-gbc\"",
    "url": "https://github.com/ch1llness/dsh-theme-gbc",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:42:00.997Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-30T05:19:43Z",
    "repoSizeKb": 25477,
    "language": "TypeScript",
@@ -202698,6 +202988,11 @@
    "installCmd": "dsh plugin add \"github:OZONGO/dsh-opencode-style\"",
    "url": "https://github.com/OZONGO/dsh-opencode-style",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:42:01.567Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-30T10:03:32Z",
    "repoSizeKb": 26279,
    "language": "JavaScript",
@@ -203561,6 +203856,11 @@
    "installCmd": "dsh plugin add \"github:MineQA/dsh-axonhub-trace-headers\"",
    "url": "https://github.com/MineQA/dsh-axonhub-trace-headers",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:42:02.572Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-26T06:05:52Z",
    "repoSizeKb": 106,
    "language": "JavaScript",
@@ -204292,6 +204592,11 @@
    "installCmd": "dsh plugin add \"github:sparkjokerben/dsh-gun-mu\"",
    "url": "https://github.com/sparkjokerben/dsh-gun-mu",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:42:03.434Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-29T19:56:47Z",
    "repoSizeKb": 75,
    "language": "JavaScript",
@@ -204366,6 +204671,11 @@
    "installCmd": "dsh plugin add \"github:2994650874-coder/dsh-session-selection-export\"",
    "url": "https://github.com/2994650874-coder/dsh-session-selection-export",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:42:03.517Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-08T20:27:20Z",
    "repoSizeKb": 126,
    "language": "JavaScript"
@@ -205460,6 +205770,11 @@
    "installCmd": "dsh plugin add \"github:stevenup/dsh-session-manager\"",
    "url": "https://github.com/stevenup/dsh-session-manager",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:42:04.828Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-15T02:56:54Z",
    "repoSizeKb": 53,
    "language": "JavaScript",
@@ -206056,6 +206371,11 @@
    "installCmd": "dsh plugin add \"github:zzl520525/dsh-share-studio\"",
    "url": "https://github.com/zzl520525/dsh-share-studio",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:42:05.528Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-23T03:21:04Z",
    "repoSizeKb": 162,
    "language": "JavaScript",
@@ -206281,6 +206601,11 @@
    "installCmd": "dsh plugin add \"github:Jielieva/dsh-organized-memory\"",
    "url": "https://github.com/Jielieva/dsh-organized-memory",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:42:05.782Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-12-30T12:26:48Z",
    "repoSizeKb": 89,
    "language": "JavaScript"
@@ -213011,6 +213336,11 @@
    "installCmd": "dsh plugin add \"github:Winnie-0721/dsh-dialogue-cleanup\"",
    "url": "https://github.com/Winnie-0721/dsh-dialogue-cleanup",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:42:13.578Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-10-13T14:21:43Z",
    "repoSizeKb": 4730,
    "language": "JavaScript",
@@ -223049,6 +223379,11 @@
    "installCmd": "dsh plugin add \"github:3360474914/dsh-net-doctor-ui\"",
    "url": "https://github.com/3360474914/dsh-net-doctor-ui",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:42:25.048Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-11-28T12:52:58Z",
    "repoSizeKb": 361,
    "language": "JavaScript",
@@ -242315,6 +242650,11 @@
    "installCmd": "dsh plugin add \"github:HAITAI-miauen/dsh-sidebar-dock\"",
    "url": "https://github.com/HAITAI-miauen/dsh-sidebar-dock",
    "firstSeenAt": "2027-01-01T06:40:49.071Z",
+   "tier": "unverified",
+   "auditAt": "2027-01-02T05:42:47.902Z",
+   "riskSignals": [
+    "audit failed: GitHub API rate limit exhausted. Set the githubToken config (or DSH_PLUGIN_HUB_T"
+   ],
    "publishedAt": "2026-11-01T10:31:48Z",
    "repoSizeKb": 1735,
    "language": "JavaScript",
