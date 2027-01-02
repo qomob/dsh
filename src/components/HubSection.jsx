@@ -5,6 +5,7 @@ import RepoCard from './RepoCard'
 import { SponsorRankRow, SponsorCard } from './SponsorSlot'
 import { CATEGORIES, SORT_OPTIONS, getCategory } from '../lib/categories'
 import { formatNumber } from '../lib/format'
+import { createRepoMatcher } from '../lib/search'
 import { sponsorFor } from '../lib/sponsors'
 import repoData from '../data/repos.json'
 import sponsorData from '../data/sponsors.json'
@@ -42,15 +43,11 @@ export default function HubSection() {
   }, [])
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase()
+    const matches = createRepoMatcher(query)
     let list = repos.filter((r) => {
       if (cat !== 'all' && r.category !== cat) return false
       if (selLang !== 'all' && r.language !== selLang) return false
-      if (q) {
-        const hay = `${r.fullName} ${r.description} ${r.descriptionOriginal || ''} ${(r.topics || []).join(' ')}`.toLowerCase()
-        if (!hay.includes(q)) return false
-      }
-      return true
+      return matches(r)
     })
     list = [...list].sort((a, b) => {
       if (sort === 'stars') return b.stars - a.stars

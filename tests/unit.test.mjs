@@ -4,6 +4,7 @@ import { describe, it } from 'node:test'
 import assert from 'node:assert/strict'
 import { categorize, getCategory } from '../src/lib/categories.js'
 import { formatNumber, relativeDate, langColor } from '../src/lib/format.js'
+import { createRepoMatcher } from '../src/lib/search.js'
 import { extractRepos } from '../scripts/aggregate/awesome.mjs'
 import { activeSponsors, sponsorFor } from '../src/lib/sponsors.js'
 
@@ -184,5 +185,29 @@ describe('sponsorFor', () => {
   it('过期赞助不会被取出', () => {
     const expired = [{ id: 'x', name: 'x', url: 'u', placement: 'card', expiresAt: '2020-01-01' }]
     assert.equal(sponsorFor(expired, 'card'), null)
+  })
+})
+
+describe('createRepoMatcher', () => {
+  it('插件名和标签允许用空格代替连接符，保留原词序', () => {
+    const matches = createRepoMatcher('  Code   Review ')
+    assert.ok(matches({ fullName: 'org/code-review' }))
+    assert.ok(matches({ topics: ['code_review'] }))
+    assert.ok(!matches({ fullName: 'org/review-code' }))
+    assert.ok(!matches({ description: 'code changes ready for review' }))
+  })
+
+  it('兼容中英文交界处的空格，保留英文单词边界', () => {
+    assert.ok(createRepoMatcher('AI 工具')({ description: 'AI工具' }))
+    assert.ok(createRepoMatcher('使用 MCP')({ descriptionOriginal: '使用MCP' }))
+    assert.ok(!createRepoMatcher('note book')({ description: 'notebook' }))
+  })
+
+  it('空查询、标点、原始完整仓库名和原文仍按字面匹配', () => {
+    assert.ok(createRepoMatcher('   ')({}))
+    assert.ok(createRepoMatcher('org/my-repo')({ fullName: 'ORG/my-repo' }))
+    assert.ok(!createRepoMatcher('org/my-repo')({ fullName: 'org/my_repo' }))
+    assert.ok(createRepoMatcher('C++')({ descriptionOriginal: 'C++ assistant' }))
+    assert.ok(!createRepoMatcher('-')({}))
   })
 })
